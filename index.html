@@ -5,65 +5,100 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="俄罗斯与乌克兰光储充项目背景调查工作台：总览、项目背景、光伏、储能、充电桩、海参崴聚焦、乌克兰聚焦、机会与路径、风险与核验，九个模块一个入口。">
 <title>俄罗斯·乌克兰 光储充项目背景调查工作台</title>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/shell.css">
 </head>
-<body id="energy-tab-shell">
-<div class="apphead"><div class="wrap">
-  <div class="eyebrow">Eastar Motors · Russia &amp; Ukraine New Energy Workbench <span>Tab 版 v1 · 更新于 2026-12-20</span></div>
-  <h1>俄罗斯·乌克兰 光储充项目背景调查工作台</h1>
-  <p class="sub">九个模块，一个入口：点上方菜单原地切换，不跳页、不丢参数。支持直接分享某个 Tab 的链接（如 #/vladivostok）。</p>
-</div></div>
+<body>
+<div class="mask" id="mask"></div>
 
-<div class="stickyhead">
-  <div class="wrap"><div class="tabbar" id="tabbar">
-<button class="tab on" data-key="overview" type="button"><span class="num">01</span><span class="tt"><b>总览看板</b><i>关键数字 · 四维信号 · 核心结论</i></span></button>
-<button class="tab" data-key="background" type="button"><span class="num">02</span><span class="tt"><b>项目背景</b><i>6000亩园区 · 超前发展区 · 远东电力</i></span></button>
-<button class="tab" data-key="solar" type="button"><span class="num">03</span><span class="tt"><b>光伏赛道</b><i>俄罗斯 vs 乌克兰 · 规模 · 政策 · 供应链</i></span></button>
-<button class="tab" data-key="storage" type="button"><span class="num">04</span><span class="tt"><b>储能赛道</b><i>20–30GWh vs 欧洲第四 · 收益机制</i></span></button>
-<button class="tab" data-key="charging" type="button"><span class="num">05</span><span class="tt"><b>充电桩赛道</b><i>60%补贴门槛 · 快充缺口 · 利用率</i></span></button>
-<button class="tab" data-key="vladivostok" type="button"><span class="num">06</span><span class="tt"><b>海参崴聚焦</b><i>本地化总装基地 · 政策组合拳 · 落地路径</i></span></button>
-<button class="tab" data-key="ukraine" type="button"><span class="num">07</span><span class="tt"><b>乌克兰聚焦</b><i>生存刚需 · 零关税 · 轻资产进入</i></span></button>
-<button class="tab" data-key="strategy" type="button"><span class="num">08</span><span class="tt"><b>机会与路径</b><i>五维打分 · 三步走 · Go/No-Go</i></span></button>
-<button class="tab" data-key="risks" type="button"><span class="num">09</span><span class="tt"><b>风险与核验</b><i>制裁 · 战争 · 认证 · 数据缺口 · 来源</i></span></button>
-  </div></div>
-  <div class="wrap"><div class="subbar">
-    <div class="chips" id="chips"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <div class="mark"><span class="dot"></span><span class="eyebrow">NEW ENERGY WORKBENCH</span></div>
+    <h1>俄罗斯·乌克兰<br>光储充项目背景调查</h1>
+    <p>Eastar Motors · Russia &amp; Ukraine</p>
+    <span class="ver">Tab 版 v2 · 更新 2026-12-20</span>
+  </div>
+
+  <nav class="navgroups" id="navgroups">
+    <div class="navgroup">
+      <div class="gtitle">认识市场</div>
+      <button class="item on" data-key="overview" type="button"><span class="num">01</span><span class="tt"><b>总览看板</b><i>关键数字 · 四维信号 · 核心结论</i></span></button>
+      <button class="item" data-key="background" type="button"><span class="num">02</span><span class="tt"><b>项目背景</b><i>6000亩园区 · 超前发展区 · 电力</i></span></button>
+    </div>
+    <div class="navgroup">
+      <div class="gtitle">赛道分析</div>
+      <button class="item" data-key="solar" type="button"><span class="num">03</span><span class="tt"><b>光伏赛道</b><i>俄乌规模 · 政策 · 供应链</i></span></button>
+      <button class="item" data-key="storage" type="button"><span class="num">04</span><span class="tt"><b>储能赛道</b><i>20–30GWh · 欧洲第四</i></span></button>
+      <button class="item" data-key="charging" type="button"><span class="num">05</span><span class="tt"><b>充电桩赛道</b><i>60%补贴门槛 · 快充缺口</i></span></button>
+    </div>
+    <div class="navgroup">
+      <div class="gtitle">区域聚焦</div>
+      <button class="item" data-key="vladivostok" type="button"><span class="num">06</span><span class="tt"><b>海参崴聚焦</b><i>本地总装 · 政策组合拳</i></span></button>
+      <button class="item" data-key="ukraine" type="button"><span class="num">07</span><span class="tt"><b>乌克兰聚焦</b><i>生存刚需 · 轻资产进入</i></span></button>
+    </div>
+    <div class="navgroup">
+      <div class="gtitle">决策工具</div>
+      <button class="item" data-key="strategy" type="button"><span class="num">08</span><span class="tt"><b>机会与路径</b><i>五维打分 · 三步走 · Go/No-Go</i></span></button>
+      <button class="item" data-key="risks" type="button"><span class="num">09</span><span class="tt"><b>风险与核验</b><i>制裁 · 战争 · 数据缺口</i></span></button>
+    </div>
+  </nav>
+
+  <div class="sidefoot">
     <div class="tools">
       <button class="tool" id="btnTop" type="button">↑ 顶部</button>
-      <button class="tool" id="btnReload" type="button">↻ 刷新本页</button>
-      <button class="tool" id="btnPrint" type="button">⎙ 打印本页</button>
+      <button class="tool" id="btnReload" type="button">↻ 刷新</button>
+      <button class="tool" id="btnPrint" type="button">⎙ 打印</button>
       <button class="tool" id="btnOpen" type="button">↗ 独立打开</button>
     </div>
+    <div class="note">九个模块原地切换 · 支持 #/模块key 分享链接</div>
+  </div>
+</aside>
+
+<div class="main">
+  <div class="mobilebar">
+    <button class="menu-btn" id="menuBtn" type="button">☰ 模块菜单</button>
+    <span class="cur" id="curName">总览看板</span>
+  </div>
+
+  <header class="apphead">
+    <div class="eyebrow">RUSSIA &amp; UKRAINE · NEW ENERGY MARKET RESEARCH</div>
+    <h1>光储充项目背景调查工作台</h1>
+    <p class="sub">左侧选择模块，原地切换不跳页；每个模块也可独立打开、打印、分享。数据更新于 2026-12-20。</p>
+  </header>
+
+  <div class="contentbar"><div class="inner">
+    <span class="now">当前：<b id="nowName">总览看板</b></span>
+    <div class="chips" id="chips"></div>
   </div></div>
-</div>
 
-<div class="wrap stage">
-  <div class="loading on" id="loading">正在载入模块…</div>
-<iframe class="frame" id="f-overview"    data-src="overview.html?embed=1"    title="总览看板" scrolling="no" loading="eager"></iframe>
-<iframe class="frame" id="f-background"  data-src="background.html?embed=1"  title="项目背景" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-solar"       data-src="solar.html?embed=1"       title="光伏赛道" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-storage"     data-src="storage.html?embed=1"     title="储能赛道" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-charging"    data-src="charging.html?embed=1"    title="充电桩赛道" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-vladivostok" data-src="vladivostok.html?embed=1" title="海参崴聚焦" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-ukraine"     data-src="ukraine.html?embed=1"     title="乌克兰聚焦" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-strategy"    data-src="strategy.html?embed=1"    title="机会与路径" scrolling="no" loading="lazy"></iframe>
-<iframe class="frame" id="f-risks"       data-src="risks.html?embed=1"       title="风险与核验" scrolling="no" loading="lazy"></iframe>
-</div>
+  <div class="stage">
+    <div class="loading on" id="loading">正在载入模块…</div>
+    <iframe class="frame on" id="f-overview"    data-src="overview.html?embed=1"    title="总览看板" scrolling="no" loading="eager"></iframe>
+    <iframe class="frame" id="f-background"  data-src="background.html?embed=1"  title="项目背景" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-solar"       data-src="solar.html?embed=1"       title="光伏赛道" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-storage"     data-src="storage.html?embed=1"     title="储能赛道" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-charging"    data-src="charging.html?embed=1"    title="充电桩赛道" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-vladivostok" data-src="vladivostok.html?embed=1" title="海参崴聚焦" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-ukraine"     data-src="ukraine.html?embed=1"     title="乌克兰聚焦" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-strategy"    data-src="strategy.html?embed=1"    title="机会与路径" scrolling="no" loading="lazy"></iframe>
+    <iframe class="frame" id="f-risks"       data-src="risks.html?embed=1"       title="风险与核验" scrolling="no" loading="lazy"></iframe>
+  </div>
 
-<footer><div class="wrap">
-  <b>独立页面（可直接访问 / 打印 / 分享）：</b><a href="overview.html" target="_blank" rel="noopener">总览看板</a> · <a href="background.html" target="_blank" rel="noopener">项目背景</a> · <a href="solar.html" target="_blank" rel="noopener">光伏赛道</a> · <a href="storage.html" target="_blank" rel="noopener">储能赛道</a> · <a href="charging.html" target="_blank" rel="noopener">充电桩赛道</a> · <a href="vladivostok.html" target="_blank" rel="noopener">海参崴聚焦</a> · <a href="ukraine.html" target="_blank" rel="noopener">乌克兰聚焦</a> · <a href="strategy.html" target="_blank" rel="noopener">机会与路径</a> · <a href="risks.html" target="_blank" rel="noopener">风险与核验</a><br>
-  数据口径与来源见各模块「数据来源 / 核验」章节；关键结论请结合最新政策、制裁清单与现场尽调复核。本站为项目背景调查，不构成投资或法律建议。
-</div></footer>
+  <footer><div class="wrap">
+    <b>独立页面：</b><a href="overview.html" target="_blank" rel="noopener">总览</a> · <a href="background.html" target="_blank" rel="noopener">项目背景</a> · <a href="solar.html" target="_blank" rel="noopener">光伏</a> · <a href="storage.html" target="_blank" rel="noopener">储能</a> · <a href="charging.html" target="_blank" rel="noopener">充电桩</a> · <a href="vladivostok.html" target="_blank" rel="noopener">海参崴</a> · <a href="ukraine.html" target="_blank" rel="noopener">乌克兰</a> · <a href="strategy.html" target="_blank" rel="noopener">机会与路径</a> · <a href="risks.html" target="_blank" rel="noopener">风险与核验</a><br>
+    数据口径与来源见各模块「数据来源 / 核验」章节；本站为项目背景调查，不构成投资或法律建议。
+  </div></footer>
+</div>
 
 <script>
 (function(){
   var MAP={"overview":{"name":"总览看板","url":"overview.html"},"background":{"name":"项目背景","url":"background.html"},"solar":{"name":"光伏赛道","url":"solar.html"},"storage":{"name":"储能赛道","url":"storage.html"},"charging":{"name":"充电桩赛道","url":"charging.html"},"vladivostok":{"name":"海参崴聚焦","url":"vladivostok.html"},"ukraine":{"name":"乌克兰聚焦","url":"ukraine.html"},"strategy":{"name":"机会与路径","url":"strategy.html"},"risks":{"name":"风险与核验","url":"risks.html"}};
-  var buttons=[].slice.call(document.querySelectorAll('#tabbar .tab'));
+  var buttons=[].slice.call(document.querySelectorAll('#navgroups .item'));
   var chips=document.getElementById('chips'), loading=document.getElementById('loading');
+  var sidebar=document.getElementById('sidebar'), mask=document.getElementById('mask');
   var active='', loaded={}, currentChip='';
 
   function frame(k){return document.getElementById('f-'+k)}
-  function headH(){return document.querySelector('.stickyhead').offsetHeight+14}
+  function headH(){var b=document.querySelector('.contentbar');return (b?b.offsetHeight:44)+14}
 
   function fit(k){
     var f=frame(k);
@@ -103,6 +138,7 @@
       window.scrollTo({top:y,behavior:'smooth'});
     }catch(e){}
   }
+  function closeMenu(){sidebar.classList.remove('open');mask.classList.remove('on')}
   function ensure(k,cb){
     if(loaded[k]){cb();return}
     var f=frame(k);
@@ -118,8 +154,11 @@
     }
     frame(k).classList.add('on');
     [].forEach.call(buttons,function(b){b.classList.toggle('on',b.getAttribute('data-key')===k)});
+    document.getElementById('nowName').textContent=MAP[k].name;
+    document.getElementById('curName').textContent=MAP[k].name;
     if(push!==false) history.replaceState(null,'','#/'+k);
     document.title=MAP[k].name+' · 俄罗斯·乌克兰光储充项目背景调查';
+    closeMenu();
     ensure(k,function(){loading.classList.remove('on');fit(k);buildChips(k)});
     window.scrollTo({top:0,behavior:'auto'});
   }
@@ -128,6 +167,10 @@
     return MAP[h]?h:'overview';
   }
   [].forEach.call(buttons,function(b){b.addEventListener('click',function(){show(b.getAttribute('data-key'))})});
+  document.getElementById('menuBtn').addEventListener('click',function(){
+    sidebar.classList.toggle('open');mask.classList.toggle('on',sidebar.classList.contains('open'));
+  });
+  mask.addEventListener('click',closeMenu);
   window.addEventListener('hashchange',function(){show(hashKey(),false)});
   window.addEventListener('resize',function(){fit(active)});
   document.getElementById('btnTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});markChip('')});
